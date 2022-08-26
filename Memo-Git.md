@@ -1,6 +1,9 @@
-Memo git 
+## Markdown Links
 
-## On your machine
+[Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+
+
+## Memo on GIT
 
 
 - Clone the repository
